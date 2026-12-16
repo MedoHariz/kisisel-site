@@ -1,0 +1,171 @@
+/* Genel Ayarlar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* Üst Başlık */
+header {
+  background-color: #1f4e79;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 16px;
+  color: #dbe7f3;
+}
+
+/* Menü */
+.menu {
+  background-color: #163859;
+  text-align: center;
+}
+
+.menu ul {
+  list-style-type: none;
+}
+
+.menu li {
+  display: inline-block;
+}
+
+.menu a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 14px 22px;
+  font-weight: bold;
+}
+
+.menu a:hover {
+  background-color: #2b6cb0;
+}
+
+/* Ana Kapsayıcı */
+.container {
+  max-width: 960px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+/* Bölümler */
+.bolum {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #dddddd;
+}
+
+.bolum h2 {
+  color: #1f4e79;
+  border-left: 5px solid #1f4e79;
+  padding-left: 10px;
+  margin-bottom: 15px;
+}
+
+/* Beceriler Listesi */
+.beceri-listesi {
+  margin-left: 20px;
+}
+
+.beceri-listesi li {
+  padding: 6px 10px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.beceri-listesi li:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Proje Kartları (Float ile Yan Yana) */
+.kart {
+  float: left;
+  width: 31.33%;
+  margin: 1%;
+  padding: 18px;
+  background-color: #fafcff;
+  border: 1px solid #cbd5e1;
+  border-top: 4px solid #1f4e79;
+  border-radius: 5px;
+}
+
+.kart h3 {
+  color: #1f4e79;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.kart:hover {
+  background-color: #edf2f7;
+}
+
+.temizle {
+  clear: both;
+}
+
+/* İletişim Bağlantıları */
+#iletisim a {
+  color: #1f4e79;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#iletisim a:hover {
+  text-decoration: underline;
+}
+
+/* Sabit Yukarı Butonu */
+.yukari-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #1f4e79;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.yukari-btn:hover {
+  background-color: #163859;
+}
+
+/* Alt Bilgi */
+footer {
+  background-color: #1f4e79;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* Mobil Uyumluluk (Media Query) */
+@media screen and (max-width: 768px) {
+  .kart {
+    float: none;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .menu li {
+    display: block;
+  }
+}
